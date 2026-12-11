@@ -1,0 +1,70 @@
+PS C:\Users\ksnej\OneDrive\Documents\5thtrisem\MLOps\AI-Powered-Christ-University-student-Helpdesk-chatbot-using-RAG_and_LLMOPs> python evaluate_models.py
+[llama3.1:8b] (21.79s) Q: What is the minimum attendance percentage required to appear for End Semester Examinations?
+A: A student must maintain a minimum of 85% attendance in aggregate across all courses at the end of the semester to be eligible to appear for the End Semester Examinations (ESE).
+--------------------------------------------------
+[llama3.1:8b] (41.05s) Q: How are Continuous Internal Assessment (CIA) marks distributed?
+A: According to the university records, the Continuous Internal Assessment (CIA) marks are distributed as follows:
+
+- 95% to 100%: 5 Marks
+- 90% to 94%: 4 Marks
+- 85% to 89%: 3 Marks
+- 80% to 84%: 2 Marks
+- 76% to 79%: 1 Mark
+- Below 76%: 0 Marks
+
+Additionally, the CIA carries 50% (50 marks) weightage for standard postgraduate and undergraduate theory courses, and the marks are broken down into four components:
+
+- CIA I (Assignment / Case Study / Quiz): 10 Marks
+- CIA II (Mid-Semester Examination - MSE): 25 Marks
+- CIA III (Research Paper / Project / Seminar): 10 Marks
+- Attendance Component: 5 Marks
+--------------------------------------------------
+[llama3.1:8b] (38.49s) Q: What is the procedure for applying for a library clearance certificate?
+A: According to the university records, the procedure for applying for a library clearance certificate is as follows:
+
+- Step 1: Log in to the student Knowledge Pro (KP) portal and check for any pending library book dues, overdue fines, or department lab dues.
+- Step 2: Return all borrowed books at the Circulation Counter and settle any overdue fines via the South Indian Bank (SIB) student smart card or online payment portal (cash is not accepted).
+- Step 3: Download the Clearance Form from Knowledge Pro (KP), obtain the digital/stamped 'No Due Clearance' from the Library Circulation Desk, and submit the University Copy at the Office of Integrated Personnel Management (IPM).
+- Step 4: Blocked hall tickets are automatically unblocked in Knowledge Pro within 1 hour of submitting the verified clearance form at the IPM office.
+--------------------------------------------------
+[mistral] (38.26s) Q: What is the minimum attendance percentage required to appear for End Semester Examinations?
+A:  A student must maintain a minimum of 85% attendance in aggregate across all courses at the end of the semester to be eligible to appear for the End Semester Examinations (ESE).
+--------------------------------------------------
+[mistral] (36.42s) Q: How are Continuous Internal Assessment (CIA) marks distributed?
+A:  The Continuous Internal Assessment (CIA) marks are distributed as follows:
+
+- CIA I (Assignment / Case Study / Quiz): 10 Marks
+- CIA II (Mid-Semester Examination - MSE): 25 Marks
+- CIA III (Research Paper / Project / Seminar): 10 Marks
+- Attendance Component: 5 Marks
+
+For the distribution of marks based on attendance, please refer to Section 1: Attendance Marks in the provided context.
+--------------------------------------------------
+[mistral] (42.71s) Q: What is the procedure for applying for a library clearance certificate?
+A:  The procedure for applying for a library clearance certificate is as follows:
+
+- Step 1: Log in to the student Knowledge Pro (KP) portal and check for any pending library book dues, overdue fines, or department lab dues.
+- Step 2: Return all borrowed books at the Circulation Counter and settle any overdue fines via the South Indian Bank (SIB) student smart card or online payment portal (cash is not accepted).
+- Step 3: Download the Clearance Form from Knowledge Pro (KP), obtain the digital/stamped 'No Due Clearance' from the Library Circulation Desk, and submit the University Copy at the Office of Integrated Personnel Management (IPM).
+- Step 4: Blocked hall tickets are automatically unblocked in Knowledge Pro within 1 hour of submitting the verified clearance form at the IPM office.
+--------------------------------------------------
+[qwen3:8b] (76.6s) Q: What is the minimum attendance percentage required to appear for End Semester Examinations?
+A: The minimum attendance percentage required to appear for End Semester Examinations (ESE) is **85%** in aggregate across all courses.
+--------------------------------------------------
+[qwen3:8b] (67.23s) Q: How are Continuous Internal Assessment (CIA) marks distributed?
+A: The Continuous Internal Assessment (CIA) marks are distributed as follows:  
+- **CIA I (Assignment / Case Study / Quiz): 10 Marks**  
+- **CIA II (Mid-Semester Examination - MSE): 25 Marks**  
+- **CIA III (Research Paper / Project / Seminar): 10 Marks**  
+- **Attendance Component: 5 Marks**  
+
+This totals **50 marks** for the CIA component.
+--------------------------------------------------
+[qwen3:8b] (87.23s) Q: What is the procedure for applying for a library clearance certificate?
+A: The procedure for applying for a library clearance certificate involves the following steps:  
+1. **Check Pending Dues**: Log in to the Knowledge Pro (KP) portal and verify any pending library book dues, overdue fines, or department lab dues.  
+2. **Return Books and Settle Fines**: Return all borrowed books at the Circulation Counter and settle overdue fines via South Indian Bank (SIB) student smart card or online payment portal (cash is not accepted).  
+3. **Download and Obtain Clearance**: Download the Clearance Form from KP, obtain the digital/stamped "No Due Clearance" from the Library Circulation Desk, and submit the University Copy at the Office of Integrated Personnel Management (IPM).  
+4. **Unblock Hall Ticket**: Blocked hall tickets are automatically unblocked in KP within 1 hour of submitting the verified clearance form at the IPM office.
+--------------------------------------------------
+PS C:\Users\ksnej\OneDrive\Documents\5thtrisem\MLOps\AI-Powered-Christ-University-student-Helpdesk-chatbot-using-RAG_and_LLMOPs> 

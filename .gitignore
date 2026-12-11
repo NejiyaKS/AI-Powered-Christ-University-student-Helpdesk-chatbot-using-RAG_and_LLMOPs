@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+chroma_db/
+mlruns/
+mlflow.db
+.DS_Store
